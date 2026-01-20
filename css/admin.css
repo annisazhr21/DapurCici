@@ -1,0 +1,317 @@
+/* CSS for All */
+* {
+  margin: 0%;
+  padding: 0%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.wrapper {
+  width: 80%;
+  padding: 1%;
+  margin: 0% auto;
+}
+.text-center {
+  text-align: center;
+}
+.text-right {
+  text-align: right;
+}
+.clearfix {
+  float: none;
+  clear: both;
+}
+
+.tbl-full {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.tbl-full th {
+  background-color: #ff6b81;
+  color: #fff;
+  padding: 10px;
+}
+
+.tbl-full td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.tbl-full td:last-child {
+  text-align: center;
+}
+
+.tbl-full .failure {
+  color: #ff4757;
+}
+
+.tbl-full .btn-secondary {
+  background-color: #477eff;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.tbl-full .btn-danger {
+  background-color: #ff4757;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.tbl-30 {
+  width: 100%;
+  background-color: #f5f5f5;
+  border-radius: 5px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tbl-30 tr:nth-child(even) {
+  background-color: #fff;
+}
+
+.tbl-30 td {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.tbl-30 td:first-child {
+  font-weight: bold;
+}
+
+.tbl-30 input[type="text"],
+.tbl-30 input[type="file"],
+.tbl-30 input[type="number"],
+.tbl-30 input[type="radio"],
+.tbl-30 label,
+.tbl-30 textarea {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.tbl-30 input[type="text"],
+.tbl-30 input[type="file"],
+.tbl-30 input[type="number"],
+.tbl-30 textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.tbl-30 input[type="radio"],
+.tbl-30 label {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.tbl-30 input[type="submit"] {
+  background-color: #ff7f50;
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.tbl-30 input[type="submit"]:hover {
+  background-color: #ff6347;
+}
+
+.btn-primary {
+  background-color: #14ec6e;
+  padding: 1%;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn-login {
+  background-color: #0cec1e;
+  padding: 5px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 0%;
+}
+.btn-primary:hover {
+  background-color: #3742fa;
+}
+.btn-secondary {
+  background-color: #7bed9f;
+  padding: 1%;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn-secondary:hover {
+  background-color: #2ed573;
+}
+.btn-danger {
+  background-color: #ff6b81;
+  padding: 1%;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn-danger:hover {
+  background-color: #ff4757;
+}
+
+.success {
+  color: #2ed573;
+  font-weight: bold;
+}
+.failure {
+  color: #ff4757;
+  font-weight: bold;
+}
+
+/* CSS for Menu Section */
+.header nav {
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 45px;
+  padding-bottom: 45px;
+  padding-left: 8%;
+  padding-right: 3%;
+  background-color: white;
+  transition: all 0.5s;
+  z-index: 997;
+  height: 0px;
+  box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+}
+.logo {
+  margin: 0;
+  padding: 0;
+  letter-spacing: 0.8px;
+  line-height: 1;
+  font-weight: 600;
+  font-size: 30px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+.logo a {
+  color: #222222;
+  font-family: "Poppins-SemiBold", sans-serif;
+  text-decoration: solid;
+}
+span {
+  color: #106eea;
+  font-family: "Poppins-SemiBold", sans-serif;
+}
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  margin-left: 400px;
+}
+nav ul li {
+  list-style-type: none;
+  display: inline-block;
+  margin-right: 20px;
+}
+nav ul li a {
+  color: #0b0000;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: capitalize;
+  position: relative;
+  padding: 20px;
+  background-color: rgba(247, 242, 245, 0.986);
+  border-radius: 20px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+nav ul li a:hover {
+  background-color: #fc2861;
+  color: #f1f2f6;
+}
+
+/* CSS for Main Content Section */
+.main-content {
+  background-color: #f1f2f6;
+  padding: 3% 0%;
+  height: 135vh;
+}
+
+.col-4 {
+  background-color: white;
+  width: 18%;
+  margin: 1%;
+  padding: 1%;
+  float: left;
+}
+
+/* CSS for Footer Section */
+.footer {
+  background-color: #ff4757;
+  color: white;
+}
+
+/* CSS for Login Page */
+
+.login {
+  border: 1px solid #ddd;
+  width: 20%;
+  margin: 10% auto;
+  padding: 2%;
+  background-color: #fff;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.login h1 {
+  text-align: center;
+  color: #ff4757;
+}
+
+.login form {
+  margin-top: 20px;
+}
+
+.login label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.login input[type="text"],
+.login input[type="password"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.login input[type="submit"] {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  background-color: #ff6b81;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login input[type="submit"]:hover {
+  background-color: #ff4757;
+}
+
+.login .error {
+  margin-top: 20px;
+  color: #ff4757;
+  text-align: center;
+}
